@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234244-F1E4-FiniteGroupCountsEventuallyDominateSmallerOrderTotals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0cb9e42784c323c98d75388d4d3ed93824eea001357a2b89ee11e147ba5d4443",
+      "source": {
+        "revision": "a62211dad71f13ca6955d0bde9aa4d4388c70f36",
+        "path": "README.md",
+        "sha256": "5ac28ec5b83afe24d24a08393215f5a1604b652c02de273dca57f9d8dc903d12",
+        "authors": [
+          "Simon R. Blackburn",
+          "Peter M. Neumann",
+          "Geetha Venkataraman"
+        ],
+        "locator": "Chapter 22, Question 22.18, the eventual comparison with the sum over all strictly smaller positive orders.",
+        "prior_credit": "Question 22.18 is credited to Simon R. Blackburn, Peter M. Neumann and Geetha Venkataraman for their published formulation. The Erdős Problems background also records the suggested cutoff at exponent seven. The historical uncertainty about Question 22.16 concerns the original pointwise conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a nonnegative integer $M$ such that for every nonnegative integer $m$ with $m\\geq M$,\n$$\\sum_{1\\leq n<2^m}g(n)\\leq g(2^m)?$$\nThe sum includes every strictly smaller positive order. The Erdős Problems note also floats the explicit cutoff $M=7$, which asks for the same weak inequality at every $m\\geq 7$. The count table gives $\\sum_{1\\leq n<128}g(n)=1268$ and $g(128)=2328$, confirming the endpoint $m=7$.",
+          "title": "Eventual dominance over the total count of finite groups of smaller orders",
+          "value": "The summed comparison asks whether one order can account for at least as many finite group types as all smaller orders combined once the exponent is large enough. Wherever it holds, the pointwise comparison also holds at that exponent."
+        },
+        "zh": {
+          "statement": "是否存在非负整数 $M$，使得对每个满足 $m\\geq M$ 的非负整数 $m$，都有\n$$\\sum_{1\\leq n<2^m}g(n)\\leq g(2^m)?$$\n求和遍历所有严格较小的正整数阶。Erdős Problems 的说明还提到明确的起点 $M=7$，即对每个 $m\\geq 7$ 要求同一个弱不等式。群计数表给出 $\\sum_{1\\leq n<128}g(n)=1268$ 和 $g(128)=2328$，验证了起点 $m=7$。",
+          "title": "充分大的二幂阶的有限群数能否达到更小各阶的总数",
+          "value": "求和比较问的是，指数充分大后，一个阶的有限群同构类数能否达到所有较小阶的总数。在哪个指数上求和比较成立，该指数上的逐阶比较也就成立。"
+        }
+      }
+    }
+  }
 }
